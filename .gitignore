@@ -1,0 +1,29 @@
+# Visual Studio files
+*.suo
+*.user
+*.ncb
+*.sdf
+*.opensdf
+Debug/
+Release/
+*.vcxproj.user
+*.vcproj.user
+*.tlog/
+*.obj
+*.pch
+*.res
+*.manifest
+*.idb
+*.pdb
+*.log
+BuildLog.htm
+mt.dep
+
+# lib3ds folder (excluded from git)
+lib3ds/
+
+# Release folder
+release/
+
+# Upgrade log
+UpgradeLog.htm
